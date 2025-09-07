@@ -1,0 +1,5 @@
+1. 安装 Node.js（建议 16.x 或 18.x 版本）
+2. 解压本项目，进入项目目录
+3. 运行命令：npm install
+4. 运行命令：npm run serve
+5. 用浏览器访问 http://localhost:8080（也可能是8081）
